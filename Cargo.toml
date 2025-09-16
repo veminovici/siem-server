@@ -1,0 +1,24 @@
+[package]
+name = "siem-server"
+version = "0.1.0"
+edition = "2021"
+authors = ["SIEM Server Team"]
+description = "A Rust server that generates logs suitable for SIEM consumption"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+warp = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.0", features = ["v4", "serde"] }
+rand = "0.8"
+env_logger = "0.10"
+log = "0.4"
+syslog = "6.0"
+clap = { version = "4.0", features = ["derive"] }
+config = "0.13"
+anyhow = "1.0"
+thiserror = "1.0"
+toml = "0.8"
+hostname = "0.3"

@@ -1,0 +1,66 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo lock file (uncomment if this is a library)
+# Cargo.lock
+
+# Logs and generated files
+logs/
+*.log
+*.jsonl
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Configuration files with sensitive data
+config.local.toml
+config.prod.toml
+*.secret
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage reports
+tarpaulin-report.html
+lcov.info
+
+# Profiling data
+perf.data
+perf.data.old
+
+# Backup files
+*.bak
+*.backup
+
+# Runtime files
+*.pid
+*.sock
+
+# Test artifacts
+test-results/
+coverage/
+
+# Documentation build
+book/

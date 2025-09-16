@@ -1,0 +1,1448 @@
+{
+  "@timestamp": "2025-09-16T09:33:00.835652+00:00",
+  "custom.cpu_usage": 13,
+  "custom.disk_usage": 77,
+  "custom.event_name": "system_reboot",
+  "custom.hostname": "db-server-02",
+  "custom.memory_usage": 26,
+  "custom.service": "postgresql",
+  "event": {
+    "action": "system-event",
+    "category": "host",
+    "created": "2025-09-16T09:33:00.835652+00:00",
+    "id": "0372b13d-3368-49f9-b6a9-e383ec006a21",
+    "kind": "event",
+    "severity": "info",
+    "type": "system"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "System reboot initiated on host: db-server-02",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "0372b13d-3368-49f9-b6a9-e383ec006a21",
+    "event_type": "system",
+    "raw_message": "System reboot initiated on host: db-server-02",
+    "severity": "info",
+    "source_system": "system_monitor"
+  },
+  "source": {
+    "name": "system_monitor",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "system",
+    "monitoring"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:00.835664+00:00",
+  "custom.affected_files": 5,
+  "custom.event_name": "intrusion_attempt",
+  "custom.hostname": "db-server-02",
+  "custom.threat_level": "low",
+  "custom.threat_type": "intrusion_attempt",
+  "event": {
+    "action": "security-alert",
+    "category": "threat",
+    "created": "2025-09-16T09:33:00.835664+00:00",
+    "id": "4cdea23d-78ea-488b-a0ef-43cc299748d8",
+    "kind": "event",
+    "severity": "critical",
+    "type": "security"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "Intrusion attempt detected on host: db-server-02",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "4cdea23d-78ea-488b-a0ef-43cc299748d8",
+    "event_type": "security",
+    "raw_message": "Intrusion attempt detected on host: db-server-02",
+    "severity": "critical",
+    "source_system": "security_scanner"
+  },
+  "source": {
+    "name": "security_scanner",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "security",
+    "threat"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:00.835666+00:00",
+  "custom.bytes_transferred": 845883,
+  "custom.destination_ip": "146.52.97.154",
+  "custom.event_name": "data_exfiltration",
+  "custom.port": 57902,
+  "custom.protocol": "TCP",
+  "custom.source_ip": "64.23.215.114",
+  "event": {
+    "action": "network-connection",
+    "category": "network",
+    "created": "2025-09-16T09:33:00.835666+00:00",
+    "id": "10944799-76e5-4bb4-981d-17799192a1f0",
+    "kind": "event",
+    "severity": "critical",
+    "type": "network"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "Potential data exfiltration detected from 64.23.215.114 to 146.52.97.154:57902",
+  "network": {
+    "destination_ip": "146.52.97.154",
+    "port": 57902,
+    "protocol": "TCP",
+    "source_ip": "64.23.215.114"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "10944799-76e5-4bb4-981d-17799192a1f0",
+    "event_type": "network",
+    "raw_message": "Potential data exfiltration detected from 64.23.215.114 to 146.52.97.154:57902",
+    "severity": "critical",
+    "source_system": "firewall"
+  },
+  "source": {
+    "name": "firewall",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "network",
+    "firewall"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505625+00:00",
+  "custom.bytes_transferred": 729071,
+  "custom.destination_ip": "180.197.90.86",
+  "custom.event_name": "connection_established",
+  "custom.port": 61564,
+  "custom.protocol": "UDP",
+  "custom.source_ip": "57.224.106.181",
+  "event": {
+    "action": "network-connection",
+    "category": "network",
+    "created": "2025-09-16T09:33:11.505625+00:00",
+    "id": "d27de3b4-dd44-4a34-aabc-d397d986e55b",
+    "kind": "event",
+    "severity": "info",
+    "type": "network"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "New network connection established from 57.224.106.181 to 180.197.90.86:61564",
+  "network": {
+    "destination_ip": "180.197.90.86",
+    "port": 61564,
+    "protocol": "UDP",
+    "source_ip": "57.224.106.181"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "d27de3b4-dd44-4a34-aabc-d397d986e55b",
+    "event_type": "network",
+    "raw_message": "New network connection established from 57.224.106.181 to 180.197.90.86:61564",
+    "severity": "info",
+    "source_system": "firewall"
+  },
+  "source": {
+    "name": "firewall",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "network",
+    "firewall"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505628+00:00",
+  "custom.bytes_transferred": 675644,
+  "custom.destination_ip": "125.237.47.191",
+  "custom.event_name": "suspicious_traffic",
+  "custom.port": 692,
+  "custom.protocol": "ICMP",
+  "custom.source_ip": "61.57.95.53",
+  "event": {
+    "action": "network-connection",
+    "category": "network",
+    "created": "2025-09-16T09:33:11.505628+00:00",
+    "id": "63ebbc12-5f22-4fda-91ec-9309535c70e9",
+    "kind": "event",
+    "severity": "warning",
+    "type": "network"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "WARN",
+  "log": {
+    "level": "WARN",
+    "logger": "siem-server"
+  },
+  "message": "Suspicious network traffic detected from 61.57.95.53 to 125.237.47.191:692",
+  "network": {
+    "destination_ip": "125.237.47.191",
+    "port": 692,
+    "protocol": "ICMP",
+    "source_ip": "61.57.95.53"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "63ebbc12-5f22-4fda-91ec-9309535c70e9",
+    "event_type": "network",
+    "raw_message": "Suspicious network traffic detected from 61.57.95.53 to 125.237.47.191:692",
+    "severity": "warning",
+    "source_system": "firewall"
+  },
+  "source": {
+    "name": "firewall",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "network",
+    "firewall"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505630+00:00",
+  "custom.affected_files": 12,
+  "custom.event_name": "intrusion_attempt",
+  "custom.hostname": "monitoring-server",
+  "custom.threat_level": "medium",
+  "custom.threat_type": "intrusion_attempt",
+  "event": {
+    "action": "security-alert",
+    "category": "threat",
+    "created": "2025-09-16T09:33:11.505630+00:00",
+    "id": "4d4d5f25-9f76-4865-ab88-a5556bc8842b",
+    "kind": "event",
+    "severity": "critical",
+    "type": "security"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "Intrusion attempt detected on host: monitoring-server",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "4d4d5f25-9f76-4865-ab88-a5556bc8842b",
+    "event_type": "security",
+    "raw_message": "Intrusion attempt detected on host: monitoring-server",
+    "severity": "critical",
+    "source_system": "security_scanner"
+  },
+  "source": {
+    "name": "security_scanner",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "security",
+    "threat"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505632+00:00",
+  "custom.cpu_usage": 82,
+  "custom.disk_usage": 66,
+  "custom.event_name": "system_reboot",
+  "custom.hostname": "db-server-02",
+  "custom.memory_usage": 24,
+  "custom.service": "apache",
+  "event": {
+    "action": "system-event",
+    "category": "host",
+    "created": "2025-09-16T09:33:11.505632+00:00",
+    "id": "4ac66b44-bc7a-4d35-8c02-632d796530df",
+    "kind": "event",
+    "severity": "info",
+    "type": "system"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "System reboot initiated on host: db-server-02",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "4ac66b44-bc7a-4d35-8c02-632d796530df",
+    "event_type": "system",
+    "raw_message": "System reboot initiated on host: db-server-02",
+    "severity": "info",
+    "source_system": "system_monitor"
+  },
+  "source": {
+    "name": "system_monitor",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "system",
+    "monitoring"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505634+00:00",
+  "custom.bytes_transferred": 343727,
+  "custom.destination_ip": "230.136.251.234",
+  "custom.event_name": "data_exfiltration",
+  "custom.port": 48511,
+  "custom.protocol": "ICMP",
+  "custom.source_ip": "22.122.185.149",
+  "event": {
+    "action": "network-connection",
+    "category": "network",
+    "created": "2025-09-16T09:33:11.505634+00:00",
+    "id": "ad502b6d-7766-4c96-8000-b7e61f9b0550",
+    "kind": "event",
+    "severity": "critical",
+    "type": "network"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "Potential data exfiltration detected from 22.122.185.149 to 230.136.251.234:48511",
+  "network": {
+    "destination_ip": "230.136.251.234",
+    "port": 48511,
+    "protocol": "ICMP",
+    "source_ip": "22.122.185.149"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "ad502b6d-7766-4c96-8000-b7e61f9b0550",
+    "event_type": "network",
+    "raw_message": "Potential data exfiltration detected from 22.122.185.149 to 230.136.251.234:48511",
+    "severity": "critical",
+    "source_system": "firewall"
+  },
+  "source": {
+    "name": "firewall",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "network",
+    "firewall"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505638+00:00",
+  "custom.event_name": "logout",
+  "custom.session_id": "b69b5c87-5d46-4a9d-89de-cdbc23645012",
+  "custom.source_ip": "90.158.223.219",
+  "custom.user_agent": "curl/7.68.0",
+  "custom.username": "test.user",
+  "event": {
+    "action": "user-login",
+    "category": "authentication",
+    "created": "2025-09-16T09:33:11.505638+00:00",
+    "id": "03def496-a7fb-46e7-9537-09ad4427e5a3",
+    "kind": "event",
+    "severity": "info",
+    "type": "authentication"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "User logged out for user: test.user",
+  "network": {
+    "source_ip": "90.158.223.219"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "03def496-a7fb-46e7-9537-09ad4427e5a3",
+    "event_type": "authentication",
+    "raw_message": "User logged out for user: test.user",
+    "severity": "info",
+    "source_system": "auth_service"
+  },
+  "source": {
+    "name": "auth_service",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "auth",
+    "security"
+  ],
+  "user": {
+    "name": "test.user",
+    "session_id": "b69b5c87-5d46-4a9d-89de-cdbc23645012"
+  }
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505640+00:00",
+  "custom.endpoint": "/api/auth",
+  "custom.event_name": "configuration_change",
+  "custom.method": "DELETE",
+  "custom.response_code": 201,
+  "custom.response_time_ms": 1059,
+  "custom.user_id": "3eeac1bd-9541-4ad1-91ed-e30861424746",
+  "event": {
+    "action": "api-call",
+    "category": "web",
+    "created": "2025-09-16T09:33:11.505640+00:00",
+    "id": "ecd40a41-e944-4f04-a7a7-c8838eadf623",
+    "kind": "event",
+    "severity": "info",
+    "type": "application"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "DELETE /api/auth Configuration changed",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "ecd40a41-e944-4f04-a7a7-c8838eadf623",
+    "event_type": "application",
+    "raw_message": "DELETE /api/auth Configuration changed",
+    "severity": "info",
+    "source_system": "web_application"
+  },
+  "source": {
+    "name": "web_application",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "application",
+    "api"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505642+00:00",
+  "custom.cpu_usage": 84,
+  "custom.disk_usage": 20,
+  "custom.event_name": "file_system_error",
+  "custom.hostname": "db-server-02",
+  "custom.memory_usage": 1,
+  "custom.service": "mysql",
+  "event": {
+    "action": "system-event",
+    "category": "host",
+    "created": "2025-09-16T09:33:11.505642+00:00",
+    "id": "aaa47559-c1f3-43bf-9979-d46696c30676",
+    "kind": "event",
+    "severity": "error",
+    "type": "system"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "File system error detected on host: db-server-02",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "aaa47559-c1f3-43bf-9979-d46696c30676",
+    "event_type": "system",
+    "raw_message": "File system error detected on host: db-server-02",
+    "severity": "error",
+    "source_system": "system_monitor"
+  },
+  "source": {
+    "name": "system_monitor",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "system",
+    "monitoring"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505644+00:00",
+  "custom.endpoint": "/api/products",
+  "custom.event_name": "database_query",
+  "custom.method": "POST",
+  "custom.response_code": 400,
+  "custom.response_time_ms": 1173,
+  "custom.user_id": "be33fa80-b118-459b-b979-3efbc432d183",
+  "event": {
+    "action": "api-call",
+    "category": "web",
+    "created": "2025-09-16T09:33:11.505644+00:00",
+    "id": "f1cf398a-8506-4895-9acd-2f919fc21731",
+    "kind": "event",
+    "severity": "info",
+    "type": "application"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "POST /api/products Database query executed",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "f1cf398a-8506-4895-9acd-2f919fc21731",
+    "event_type": "application",
+    "raw_message": "POST /api/products Database query executed",
+    "severity": "info",
+    "source_system": "web_application"
+  },
+  "source": {
+    "name": "web_application",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "application",
+    "api"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:11.505645+00:00",
+  "custom.cpu_usage": 2,
+  "custom.disk_usage": 79,
+  "custom.event_name": "file_system_error",
+  "custom.hostname": "monitoring-server",
+  "custom.memory_usage": 10,
+  "custom.service": "nginx",
+  "event": {
+    "action": "system-event",
+    "category": "host",
+    "created": "2025-09-16T09:33:11.505645+00:00",
+    "id": "7fef4362-8d7f-4e44-acab-44fd44bf3a9d",
+    "kind": "event",
+    "severity": "error",
+    "type": "system"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "File system error detected on host: monitoring-server",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "7fef4362-8d7f-4e44-acab-44fd44bf3a9d",
+    "event_type": "system",
+    "raw_message": "File system error detected on host: monitoring-server",
+    "severity": "error",
+    "source_system": "system_monitor"
+  },
+  "source": {
+    "name": "system_monitor",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "system",
+    "monitoring"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473743+00:00",
+  "custom.event_name": "password_change",
+  "custom.session_id": "09ed1dd3-0288-4391-9c53-c62a43952740",
+  "custom.source_ip": "41.128.131.229",
+  "custom.user_agent": "curl/7.68.0",
+  "custom.username": "john.doe",
+  "event": {
+    "action": "user-login",
+    "category": "authentication",
+    "created": "2025-09-16T09:33:21.473743+00:00",
+    "id": "a362f1db-9eb1-4a48-b51d-4de0e3b833d3",
+    "kind": "event",
+    "severity": "info",
+    "type": "authentication"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "Password changed successfully for user: john.doe",
+  "network": {
+    "source_ip": "41.128.131.229"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "a362f1db-9eb1-4a48-b51d-4de0e3b833d3",
+    "event_type": "authentication",
+    "raw_message": "Password changed successfully for user: john.doe",
+    "severity": "info",
+    "source_system": "auth_service"
+  },
+  "source": {
+    "name": "auth_service",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "auth",
+    "security"
+  ],
+  "user": {
+    "name": "john.doe",
+    "session_id": "09ed1dd3-0288-4391-9c53-c62a43952740"
+  }
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473747+00:00",
+  "custom.endpoint": "/api/products",
+  "custom.event_name": "configuration_change",
+  "custom.method": "DELETE",
+  "custom.response_code": 404,
+  "custom.response_time_ms": 1468,
+  "custom.user_id": "33f0ae5f-3cb7-4c9a-b1b8-8591cdf404d6",
+  "event": {
+    "action": "api-call",
+    "category": "web",
+    "created": "2025-09-16T09:33:21.473747+00:00",
+    "id": "b080786d-ca87-436f-b889-1ee88b9a9299",
+    "kind": "event",
+    "severity": "info",
+    "type": "application"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "DELETE /api/products Configuration changed",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "b080786d-ca87-436f-b889-1ee88b9a9299",
+    "event_type": "application",
+    "raw_message": "DELETE /api/products Configuration changed",
+    "severity": "info",
+    "source_system": "web_application"
+  },
+  "source": {
+    "name": "web_application",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "application",
+    "api"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473749+00:00",
+  "custom.affected_files": 47,
+  "custom.event_name": "vulnerability_scan",
+  "custom.hostname": "web-server-01",
+  "custom.threat_level": "high",
+  "custom.threat_type": "vulnerability_scan",
+  "event": {
+    "action": "security-alert",
+    "category": "threat",
+    "created": "2025-09-16T09:33:21.473749+00:00",
+    "id": "156704ba-7d8e-4bb7-85ae-4b0330f9f5ff",
+    "kind": "event",
+    "severity": "info",
+    "type": "security"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "Vulnerability scan completed on host: web-server-01",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "156704ba-7d8e-4bb7-85ae-4b0330f9f5ff",
+    "event_type": "security",
+    "raw_message": "Vulnerability scan completed on host: web-server-01",
+    "severity": "info",
+    "source_system": "security_scanner"
+  },
+  "source": {
+    "name": "security_scanner",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "security",
+    "threat"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473752+00:00",
+  "custom.endpoint": "/api/auth",
+  "custom.event_name": "api_call",
+  "custom.method": "PUT",
+  "custom.response_code": 201,
+  "custom.response_time_ms": 801,
+  "custom.user_id": "db60e671-901c-4444-92a3-c7904a82e635",
+  "event": {
+    "action": "api-call",
+    "category": "web",
+    "created": "2025-09-16T09:33:21.473752+00:00",
+    "id": "0b6c06e6-a852-41b5-9898-c24fe31757b6",
+    "kind": "event",
+    "severity": "info",
+    "type": "application"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "PUT /api/auth API endpoint called",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "0b6c06e6-a852-41b5-9898-c24fe31757b6",
+    "event_type": "application",
+    "raw_message": "PUT /api/auth API endpoint called",
+    "severity": "info",
+    "source_system": "web_application"
+  },
+  "source": {
+    "name": "web_application",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "application",
+    "api"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473754+00:00",
+  "custom.event_name": "login_failed",
+  "custom.session_id": "fab4f08c-a1b4-44fe-a9a4-1ac9142f56c8",
+  "custom.source_ip": "232.111.169.135",
+  "custom.user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+  "custom.username": "john.doe",
+  "event": {
+    "action": "user-login",
+    "category": "authentication",
+    "created": "2025-09-16T09:33:21.473754+00:00",
+    "id": "116e7e5f-8d96-4f4c-883a-b7d26e2f9e70",
+    "kind": "event",
+    "severity": "warning",
+    "type": "authentication"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "WARN",
+  "log": {
+    "level": "WARN",
+    "logger": "siem-server"
+  },
+  "message": "Failed login attempt for user: john.doe",
+  "network": {
+    "source_ip": "232.111.169.135"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "116e7e5f-8d96-4f4c-883a-b7d26e2f9e70",
+    "event_type": "authentication",
+    "raw_message": "Failed login attempt for user: john.doe",
+    "severity": "warning",
+    "source_system": "auth_service"
+  },
+  "source": {
+    "name": "auth_service",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "auth",
+    "security"
+  ],
+  "user": {
+    "name": "john.doe",
+    "session_id": "fab4f08c-a1b4-44fe-a9a4-1ac9142f56c8"
+  }
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473757+00:00",
+  "custom.cpu_usage": 76,
+  "custom.disk_usage": 92,
+  "custom.event_name": "low_disk_space",
+  "custom.hostname": "db-server-02",
+  "custom.memory_usage": 95,
+  "custom.service": "nginx",
+  "event": {
+    "action": "system-event",
+    "category": "host",
+    "created": "2025-09-16T09:33:21.473757+00:00",
+    "id": "fab2110d-3f33-43a6-b52f-f02820a3ad02",
+    "kind": "event",
+    "severity": "error",
+    "type": "system"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "Low disk space warning on host: db-server-02",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "fab2110d-3f33-43a6-b52f-f02820a3ad02",
+    "event_type": "system",
+    "raw_message": "Low disk space warning on host: db-server-02",
+    "severity": "error",
+    "source_system": "system_monitor"
+  },
+  "source": {
+    "name": "system_monitor",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "system",
+    "monitoring"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473759+00:00",
+  "custom.bytes_transferred": 940106,
+  "custom.destination_ip": "124.97.185.235",
+  "custom.event_name": "suspicious_traffic",
+  "custom.port": 30689,
+  "custom.protocol": "ICMP",
+  "custom.source_ip": "14.58.50.3",
+  "event": {
+    "action": "network-connection",
+    "category": "network",
+    "created": "2025-09-16T09:33:21.473759+00:00",
+    "id": "1821bceb-0fa5-4a74-a375-c1e11cd13939",
+    "kind": "event",
+    "severity": "warning",
+    "type": "network"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "WARN",
+  "log": {
+    "level": "WARN",
+    "logger": "siem-server"
+  },
+  "message": "Suspicious network traffic detected from 14.58.50.3 to 124.97.185.235:30689",
+  "network": {
+    "destination_ip": "124.97.185.235",
+    "port": 30689,
+    "protocol": "ICMP",
+    "source_ip": "14.58.50.3"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "1821bceb-0fa5-4a74-a375-c1e11cd13939",
+    "event_type": "network",
+    "raw_message": "Suspicious network traffic detected from 14.58.50.3 to 124.97.185.235:30689",
+    "severity": "warning",
+    "source_system": "firewall"
+  },
+  "source": {
+    "name": "firewall",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "network",
+    "firewall"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473762+00:00",
+  "custom.event_name": "privilege_escalation",
+  "custom.session_id": "fc6e6d84-a0ee-40a9-aae2-1e66aa740a3e",
+  "custom.source_ip": "110.196.14.44",
+  "custom.user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36",
+  "custom.username": "admin",
+  "event": {
+    "action": "user-login",
+    "category": "authentication",
+    "created": "2025-09-16T09:33:21.473762+00:00",
+    "id": "dbcc7144-d3ab-45ca-bcd8-f3be73b0d3db",
+    "kind": "event",
+    "severity": "critical",
+    "type": "authentication"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "Privilege escalation detected for user: admin",
+  "network": {
+    "source_ip": "110.196.14.44"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "dbcc7144-d3ab-45ca-bcd8-f3be73b0d3db",
+    "event_type": "authentication",
+    "raw_message": "Privilege escalation detected for user: admin",
+    "severity": "critical",
+    "source_system": "auth_service"
+  },
+  "source": {
+    "name": "auth_service",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "auth",
+    "security"
+  ],
+  "user": {
+    "name": "admin",
+    "session_id": "fc6e6d84-a0ee-40a9-aae2-1e66aa740a3e"
+  }
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473764+00:00",
+  "custom.event_name": "password_change",
+  "custom.session_id": "11e95b92-00a2-4e45-a04a-66960336bab1",
+  "custom.source_ip": "162.254.65.3",
+  "custom.user_agent": "curl/7.68.0",
+  "custom.username": "service.account",
+  "event": {
+    "action": "user-login",
+    "category": "authentication",
+    "created": "2025-09-16T09:33:21.473764+00:00",
+    "id": "83a574ee-a40c-43fd-929e-947ed45cc22f",
+    "kind": "event",
+    "severity": "info",
+    "type": "authentication"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "INFO",
+  "log": {
+    "level": "INFO",
+    "logger": "siem-server"
+  },
+  "message": "Password changed successfully for user: service.account",
+  "network": {
+    "source_ip": "162.254.65.3"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "83a574ee-a40c-43fd-929e-947ed45cc22f",
+    "event_type": "authentication",
+    "raw_message": "Password changed successfully for user: service.account",
+    "severity": "info",
+    "source_system": "auth_service"
+  },
+  "source": {
+    "name": "auth_service",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "auth",
+    "security"
+  ],
+  "user": {
+    "name": "service.account",
+    "session_id": "11e95b92-00a2-4e45-a04a-66960336bab1"
+  }
+}
+{
+  "@timestamp": "2025-09-16T09:33:21.473766+00:00",
+  "custom.affected_files": 37,
+  "custom.event_name": "policy_violation",
+  "custom.hostname": "db-server-02",
+  "custom.threat_level": "critical",
+  "custom.threat_type": "policy_violation",
+  "event": {
+    "action": "security-alert",
+    "category": "threat",
+    "created": "2025-09-16T09:33:21.473766+00:00",
+    "id": "ca0527c2-557e-465a-9703-dd74d6a5c1a7",
+    "kind": "event",
+    "severity": "warning",
+    "type": "security"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "WARN",
+  "log": {
+    "level": "WARN",
+    "logger": "siem-server"
+  },
+  "message": "Security policy violation on host: db-server-02",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "ca0527c2-557e-465a-9703-dd74d6a5c1a7",
+    "event_type": "security",
+    "raw_message": "Security policy violation on host: db-server-02",
+    "severity": "warning",
+    "source_system": "security_scanner"
+  },
+  "source": {
+    "name": "security_scanner",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "security",
+    "threat"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:30.836766+00:00",
+  "custom.affected_files": 42,
+  "custom.event_name": "intrusion_attempt",
+  "custom.hostname": "web-server-01",
+  "custom.threat_level": "high",
+  "custom.threat_type": "intrusion_attempt",
+  "event": {
+    "action": "security-alert",
+    "category": "threat",
+    "created": "2025-09-16T09:33:30.836766+00:00",
+    "id": "cf5db3dd-9f59-4dbf-801f-d463319de442",
+    "kind": "event",
+    "severity": "critical",
+    "type": "security"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "Intrusion attempt detected on host: web-server-01",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "cf5db3dd-9f59-4dbf-801f-d463319de442",
+    "event_type": "security",
+    "raw_message": "Intrusion attempt detected on host: web-server-01",
+    "severity": "critical",
+    "source_system": "security_scanner"
+  },
+  "source": {
+    "name": "security_scanner",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "security",
+    "threat"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:30.836772+00:00",
+  "custom.cpu_usage": 19,
+  "custom.disk_usage": 4,
+  "custom.event_name": "low_disk_space",
+  "custom.hostname": "load-balancer",
+  "custom.memory_usage": 31,
+  "custom.service": "apache",
+  "event": {
+    "action": "system-event",
+    "category": "host",
+    "created": "2025-09-16T09:33:30.836772+00:00",
+    "id": "c1583027-4565-414c-a290-f36cfaf51b79",
+    "kind": "event",
+    "severity": "error",
+    "type": "system"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "ERROR",
+  "log": {
+    "level": "ERROR",
+    "logger": "siem-server"
+  },
+  "message": "Low disk space warning on host: load-balancer",
+  "network": {},
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "c1583027-4565-414c-a290-f36cfaf51b79",
+    "event_type": "system",
+    "raw_message": "Low disk space warning on host: load-balancer",
+    "severity": "error",
+    "source_system": "system_monitor"
+  },
+  "source": {
+    "name": "system_monitor",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "system",
+    "monitoring"
+  ],
+  "user": {}
+}
+{
+  "@timestamp": "2025-09-16T09:33:30.836777+00:00",
+  "custom.event_name": "login_failed",
+  "custom.session_id": "be7439fd-ad91-4270-8f0e-ec8aa3dade4a",
+  "custom.source_ip": "92.112.214.91",
+  "custom.user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36",
+  "custom.username": "admin",
+  "event": {
+    "action": "user-login",
+    "category": "authentication",
+    "created": "2025-09-16T09:33:30.836777+00:00",
+    "id": "0bb89bc6-64ef-415f-ba42-3d12af39cbcd",
+    "kind": "event",
+    "severity": "warning",
+    "type": "authentication"
+  },
+  "host": {
+    "ip": "127.0.0.1",
+    "name": "Vlads-MacBook-Air.local"
+  },
+  "level": "WARN",
+  "log": {
+    "level": "WARN",
+    "logger": "siem-server"
+  },
+  "message": "Failed login attempt for user: admin",
+  "network": {
+    "source_ip": "92.112.214.91"
+  },
+  "process": {
+    "name": "siem-server",
+    "pid": 47507
+  },
+  "service": {
+    "name": "siem-server",
+    "version": "0.1.0"
+  },
+  "siem": {
+    "event_id": "0bb89bc6-64ef-415f-ba42-3d12af39cbcd",
+    "event_type": "authentication",
+    "raw_message": "Failed login attempt for user: admin",
+    "severity": "warning",
+    "source_system": "auth_service"
+  },
+  "source": {
+    "name": "auth_service",
+    "type": "siem-server",
+    "version": "0.1.0"
+  },
+  "tags": [
+    "auth",
+    "security"
+  ],
+  "user": {
+    "name": "admin",
+    "session_id": "be7439fd-ad91-4270-8f0e-ec8aa3dade4a"
+  }
+}

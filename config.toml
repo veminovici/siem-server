@@ -1,0 +1,14 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+workers = 4
+
+[logging]
+enable_stdout = true
+enable_file = true
+enable_syslog = false
+file_path = "logs/siem-events.jsonl"
+interval_seconds = 30
+log_level = "info"
+max_file_size_mb = 100
+max_files = 10

@@ -1,0 +1,1 @@
+/Users/vlade/Atelier/simplee/siem-server/target/release/siem-server: /Users/vlade/Atelier/simplee/siem-server/src/config.rs /Users/vlade/Atelier/simplee/siem-server/src/events.rs /Users/vlade/Atelier/simplee/siem-server/src/logger.rs /Users/vlade/Atelier/simplee/siem-server/src/main.rs
